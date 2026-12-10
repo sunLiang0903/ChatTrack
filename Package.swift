@@ -20,8 +20,8 @@ let package = Package(
             name: "Bytetrack",
 
             // ---- 方式 A：远程 zip（默认）----
-            url: "https://github.com/sunLiang0903/ChatTrack/releases/download/1.25.0/Bytetrack-1.25.0.zip",
-            checksum: "caeca9e64abc51d4f8e002c1aaa856282885cf1472c437120e31eb7eb7dd5534"
+            url: "https://github.com/sunLiang0903/ChatTrack/releases/download/1.26.0/Bytetrack-1.26.0.zip",
+            checksum: "8b020eed658cdcc724e74fd2f82168466321f13fcc1f4fc58b6c697797f273c4"
 
             // ---- 方式 B：本地 xcframework（调试时启用，需注释上面两行）----
             // path: "Bytetrack.xcframework"
