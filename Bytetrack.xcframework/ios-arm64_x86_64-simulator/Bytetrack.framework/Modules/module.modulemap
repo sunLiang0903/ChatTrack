@@ -1,0 +1,11 @@
+// Module map for Bytetrack.framework
+framework module Bytetrack {
+  umbrella header "Bytetrack.h"
+
+  export *
+  module * { export * }
+
+  // Bytetrack 是动态 framework，所依赖的系统 framework/库已写入 Mach-O 的
+  // LC_LOAD_DYLIB，由 dyld 在加载时自动处理，无需在此声明 autolink。
+  // 宿主用 SPM / @import 引入即可，无需手动添加系统库，也无需 -ObjC。
+}
